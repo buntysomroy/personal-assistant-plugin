@@ -1,0 +1,16 @@
+{
+  "name": "personal-assistant",
+  "version": "0.1.0",
+  "description": "Personal-assistant skills for Claude Code: onboard a personal Google account, drive GUI-only apps via screen mirroring, and cancel subscriptions inside mobile apps",
+  "author": {
+    "name": "Bunty Somroy"
+  },
+  "repository": "https://github.com/buntysomroy/personal-assistant-plugin",
+  "license": "MIT",
+  "keywords": [
+    "personal-assistant",
+    "google-workspace",
+    "computer-use",
+    "subscriptions"
+  ]
+}

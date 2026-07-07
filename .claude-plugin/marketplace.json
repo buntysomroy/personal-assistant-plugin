@@ -1,0 +1,27 @@
+{
+  "name": "personal-assistant-plugin",
+  "owner": {
+    "name": "Bunty Somroy"
+  },
+  "metadata": {
+    "description": "Marketplace for the Personal Assistant AI plugin",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "personal-assistant",
+      "description": "Personal-assistant skills for Claude Code: onboard a personal Google account, drive GUI-only apps via screen mirroring, and cancel subscriptions inside mobile apps",
+      "author": {
+        "name": "Bunty Somroy"
+      },
+      "homepage": "https://github.com/buntysomroy/personal-assistant-plugin",
+      "tags": [
+        "personal-assistant",
+        "google-workspace",
+        "computer-use",
+        "subscriptions"
+      ],
+      "source": "./"
+    }
+  ]
+}
